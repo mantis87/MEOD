@@ -1,0 +1,1 @@
+Adicionar a pasta MEOD na pasta \Algorithms\Multi-objective optimization no PlatEMO
